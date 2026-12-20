@@ -1,43 +1,47 @@
-# GHLearning - EasyLibPhoneNumber
+# ghlearning-easylibphonenumber
 
-簡短說明：此專案為一個使用 `libphonenumber-csharp` 的 .NET Web API 範例（目標為 .NET 10）。
+**English** | [繁體中文](README.zh-TW.md)
 
-## 專案架構
+A minimal .NET Web API that validates and formats phone numbers with [`libphonenumber-csharp`](https://github.com/twcclegg/libphonenumber-csharp), the C# port of Google's libphonenumber.
 
-```
-GHLearning-EasyLibPhoneNumber/
-├─ src/
-│  └─ GHLearning.EasyLibPhoneNumber.WebApi/
-│     └─ GHLearning.EasyLibPhoneNumber.WebApi.csproj
-```
+## Endpoint
 
-- 專案檔：`src/GHLearning.EasyLibPhoneNumber.WebApi/GHLearning.EasyLibPhoneNumber.WebApi.csproj`
-- 目標框架：`net10.0`
+`GET /phone/Validate?phone={phone}&defaultRegion={region}`
 
-## 相依套件清單
+- `phone` - the number to parse, in any common format (`0912345678`, `+886 912 345 678`, ...)
+- `defaultRegion` - ISO 3166-1 region used when the number has no country code (default `TW`)
 
-此專案在 `csproj` 中引用的套件：
+A parsable number returns `200 OK` with the number in the `E164`, `International`, `National` and `RFC3966` formats. An empty or unparsable number returns `400 Bad Request` with an error message.
 
-- `libphonenumber-csharp` — Version `9.0.26`  
-  用於解析與格式化電話號碼（基於 Google libphonenumber 的 C# 移植）。
-- `Microsoft.AspNetCore.OpenApi` — Version `10.0.4`  
-  用於產生 OpenAPI / Swagger 支援。
-- `Scalar.AspNetCore` — Version `2.13.17`  
-  提供對大型儲存庫（monorepo）友善的 Git 優化整合（視專案需求可能用於 CI/開發流程）。
+API documentation is available through OpenAPI + Scalar.
 
-此外 `csproj` 已啟用：
-
-- `Nullable`：`enable`
-- `ImplicitUsings`：`enable`
-
-## 快速啟動
-
-在專案根目錄執行：
+## Project structure
 
 ```
+ghlearning-easylibphonenumber/
+└─ src/
+   └─ GHLearning.EasyLibPhoneNumber.WebApi/   minimal API (Program.cs)
+```
+
+- Project file: `src/GHLearning.EasyLibPhoneNumber.WebApi/GHLearning.EasyLibPhoneNumber.WebApi.csproj`
+- Target framework: `net11.0`; `Nullable` and `ImplicitUsings` are enabled
+
+## Dependencies
+
+- `libphonenumber-csharp` - parses and formats phone numbers.
+- `Microsoft.AspNetCore.OpenApi` - generates the OpenAPI document.
+- `Scalar.AspNetCore` - interactive API reference UI for the OpenAPI document.
+
+## Getting started
+
+Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download). From the repository root:
+
+```bash
 dotnet restore
 dotnet build
 dotnet run --project src/GHLearning.EasyLibPhoneNumber.WebApi
 ```
 
-如需進一步說明或要加入使用範例，請告知要補充的部分。
+## For AI agents
+
+See [AGENTS.md](AGENTS.md) for repository conventions and commands.
