@@ -1,4 +1,4 @@
-# ghlearning-easylibphonenumber
+# ghlearning-libphonenumber-sample
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -18,12 +18,12 @@ API documentation is available through OpenAPI + Scalar.
 ## Project structure
 
 ```
-ghlearning-easylibphonenumber/
+ghlearning-libphonenumber-sample/
 └─ src/
-   └─ GHLearning.EasyLibPhoneNumber.WebApi/   minimal API (Program.cs)
+   └─ GHLearning.LibPhoneNumberSample.WebApi/   minimal API (Program.cs)
 ```
 
-- Project file: `src/GHLearning.EasyLibPhoneNumber.WebApi/GHLearning.EasyLibPhoneNumber.WebApi.csproj`
+- Project file: `src/GHLearning.LibPhoneNumberSample.WebApi/GHLearning.LibPhoneNumberSample.WebApi.csproj`
 - Target framework: `net11.0`; `Nullable` and `ImplicitUsings` are enabled
 
 ## Dependencies
@@ -39,7 +39,7 @@ Prerequisite: [.NET 11 SDK](https://dotnet.microsoft.com/download). From the rep
 ```bash
 dotnet restore
 dotnet build
-dotnet run --project src/GHLearning.EasyLibPhoneNumber.WebApi
+dotnet run --project src/GHLearning.LibPhoneNumberSample.WebApi
 ```
 
 ## For AI agents

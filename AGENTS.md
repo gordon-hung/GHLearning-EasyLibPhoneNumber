@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easylibphonenumber**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-libphonenumber-sample**.
 
 ## Read the README first
 
@@ -15,12 +15,12 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easylibphonenumber`
-- Solution: `GHLearning.EasyLibPhoneNumber.slnx`
+- GitHub: `gordon-hung/ghlearning-libphonenumber-sample`
+- Solution: `GHLearning.LibPhoneNumberSample.slnx`
 - Target framework: .NET 11 (`net11.0`), defined in the project file.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyLibPhoneNumber.WebApi/GHLearning.EasyLibPhoneNumber.WebApi.csproj` (web)
+  - `src/GHLearning.LibPhoneNumberSample.WebApi/GHLearning.LibPhoneNumberSample.WebApi.csproj` (web)
 
 ## Build and test
 

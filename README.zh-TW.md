@@ -1,4 +1,4 @@
-# ghlearning-easylibphonenumber
+# ghlearning-libphonenumber-sample
 
 [English](README.md) | **繁體中文**
 
@@ -18,12 +18,12 @@ API 文件透過 OpenAPI + Scalar 提供。
 ## 專案架構
 
 ```
-ghlearning-easylibphonenumber/
+ghlearning-libphonenumber-sample/
 └─ src/
-   └─ GHLearning.EasyLibPhoneNumber.WebApi/   Minimal API（Program.cs）
+   └─ GHLearning.LibPhoneNumberSample.WebApi/   Minimal API（Program.cs）
 ```
 
-- 專案檔：`src/GHLearning.EasyLibPhoneNumber.WebApi/GHLearning.EasyLibPhoneNumber.WebApi.csproj`
+- 專案檔：`src/GHLearning.LibPhoneNumberSample.WebApi/GHLearning.LibPhoneNumberSample.WebApi.csproj`
 - 目標框架：`net11.0`；已啟用 `Nullable` 與 `ImplicitUsings`
 
 ## 相依套件
@@ -39,7 +39,7 @@ ghlearning-easylibphonenumber/
 ```bash
 dotnet restore
 dotnet build
-dotnet run --project src/GHLearning.EasyLibPhoneNumber.WebApi
+dotnet run --project src/GHLearning.LibPhoneNumberSample.WebApi
 ```
 
 ## 給 AI agent

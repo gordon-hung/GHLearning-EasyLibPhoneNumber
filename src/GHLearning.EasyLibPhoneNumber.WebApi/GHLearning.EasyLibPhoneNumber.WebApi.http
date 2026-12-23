@@ -1,6 +1,0 @@
-@GHLearning.EasyLibPhoneNumber.WebApi_HostAddress = http://localhost:5227
-
-GET {{GHLearning.EasyLibPhoneNumber.WebApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
